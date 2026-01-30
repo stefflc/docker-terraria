@@ -1,7 +1,7 @@
 FROM quay.io/justcontainers/base
 
-ARG version="1449"
-LABEL maintainer="github@aram.nubmail.ca"
+ARG version="1452"
+LABEL maintainer="Chad"
 
 ADD "https://terraria.org/api/download/pc-dedicated-server/terraria-server-${version}.zip" /tmp/terraria.zip
 
